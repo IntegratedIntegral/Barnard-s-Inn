@@ -1,0 +1,31 @@
+{
+    "size": [800, 600],
+    "background": "computer",
+    "use_overlay": false,
+    "clickables": [
+        {
+            "type": "door",
+            "image": "login",
+            "pos": [300, 100],
+            "display_text": "Login as Admin",
+            "level_fn": "computer.json",
+            "required_objective": "login"
+        },
+        {
+            "type": "door",
+            "image": "exit",
+            "pos": [680, 50],
+            "display_text": "Exit",
+            "level_fn": "admin_room.json"
+        },
+        {
+            "type": "input_reciever",
+            "image": "password_button",
+            "pos": [340, 400],
+            "display_text": "Enter password",
+            "correct_input": "98117110",
+            "num_input_style": "password",
+            "objective": "login"
+        }
+    ]
+}

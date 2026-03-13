@@ -1,0 +1,39 @@
+{
+    "size": [1100, 600],
+    "background": "basement",
+    "use_overlay": true,
+    "clickables": [
+        {
+            "type": "note",
+            "image": "note0",
+            "pos": [394, 325],
+            "display_text": "note",
+            "text": "Everyone keeps forgetting, so as a reminder: sponges are in the second left box, on the top shelf; spare pipes are in the rightmost box, on the second top shelf; and computer components are in the second left box, on the bottom shelf.",
+            "note_display_style": "note"
+        },
+        {
+            "type": "note",
+            "image": "note0",
+            "pos": [684, 333],
+            "display_text": "note",
+            "text": "The password for the storage room is the first two digits for Barnard's Inn's phone number, followed by the last three.",
+            "note_display_style": "note"
+        },
+        {
+            "type": "door",
+            "image": "stairs",
+            "pos": [100, 166],
+            "display_text": "Go to administration room",
+            "level_fn": "admin_room.json"
+        },
+        {
+            "type": "objective",
+            "image": "crack",
+            "pos": [644, 469],
+            "display_text": "Fix pipe",
+            "objective": "fix_pipe",
+            "required_objective": "find_pipe",
+            "delete_when_complete": true
+        }
+    ]
+}

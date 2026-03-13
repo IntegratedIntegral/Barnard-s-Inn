@@ -1,0 +1,41 @@
+{
+    "start_level_fn": "admin_room.json",
+    "objectives": [
+        {
+            "name": "restore_heating",
+            "message": "Heating is restored",
+            "warning": ""
+        },
+        {
+            "name": "fix_pipe",
+            "message": "Kerosene pipe is fixed",
+            "warning": "\"Error: kerosene not supplied\""
+        },
+        {
+            "name": "find_pipe",
+            "message": "Found a replacement pipe",
+            "warning": "You need a replacement pipe"
+        },
+        {
+            "name": "login",
+            "message": "Logged into computer",
+            "warning": "Enter password"
+        },
+        {
+            "name": "fix_computer",
+            "message": "Computer is usable",
+            "warning": "Computer is missing a component"
+        },
+        {
+            "name": "find_ram",
+            "message": "Found a RAM stick",
+            "warning": "You need a component"
+        },
+        {
+            "name": "unlock_storage",
+            "message": "Storage door unlocked",
+            "warning": "The door is locked"
+        }
+    ],
+    "win_objective": "restore_heating"
+}

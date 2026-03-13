@@ -1,0 +1,21 @@
+{
+    "start_level_fn": "test.json",
+    "objectives": [
+        {
+            "name": "a",
+            "message": "You did a, so congrats",
+            "warning": ""
+        },
+        {
+            "name": "b",
+            "message": "You did b",
+            "warning": "You must do b first"
+        },
+        {
+            "name": "c",
+            "message": "You entered password",
+            "warning": "You must enter password"
+        }
+    ],
+    "win_objective": "a"
+}

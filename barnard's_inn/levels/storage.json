@@ -1,0 +1,120 @@
+{
+    "size": [1000, 700],
+    "background": "storage",
+    "use_overlay": true,
+    "clickables": [
+        {
+            "type": "door",
+            "image": "door",
+            "pos": [642, 280],
+            "display_text": "Go to administration room",
+            "level_fn": "admin_room.json"
+        },
+        {
+            "type": "note",
+            "image": "note0",
+            "pos": [171, 246],
+            "display_text": "note",
+            "text": "Ascii table:\na: 97  b: 98  c: 99  d: 100  e: 101  f: 102  g: 103  h: 104  i: 105  j: 106  k: 107  l: 108  m: 109  n: 110  o: 111  p: 112  q: 113  r: 114  s: 115  t: 116  u: 117  v: 118  w: 119  x: 120  y: 121  z: 122",
+            "note_display_style": "note"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [196, 157],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [302, 157],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [401, 157],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [499, 157],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [204, 265],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [303, 265],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [398, 265],
+            "display_text": "Search box"
+        },
+        {
+            "type": "objective",
+            "image": "box",
+            "pos": [495, 265],
+            "display_text": "Search box",
+            "objective": "find_pipe"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [197, 382],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [301, 382],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [405, 382],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [502, 382],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [200, 504],
+            "display_text": "Search box"
+        },
+        {
+            "type": "objective",
+            "image": "box",
+            "pos": [296, 504],
+            "display_text": "Search box",
+            "objective": "find_ram"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [399, 504],
+            "display_text": "Search box"
+        },
+        {
+            "type": "none",
+            "image": "box",
+            "pos": [505, 504],
+            "display_text": "Search box"
+        }
+    ]
+}

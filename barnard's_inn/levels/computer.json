@@ -1,0 +1,22 @@
+{
+    "size": [800, 600],
+    "background": "computer",
+    "use_overlay": false,
+    "clickables": [
+        {
+            "type": "door",
+            "image": "exit",
+            "pos": [680, 50],
+            "display_text": "Exit",
+            "level_fn": "admin_room.json"
+        },
+        {
+            "type": "objective",
+            "image": "executable",
+            "pos": [100, 50],
+            "display_text": "activate_heating_system.exe",
+            "objective": "restore_heating",
+            "required_objective": "fix_pipe"
+        }
+    ]
+}

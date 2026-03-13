@@ -1,0 +1,38 @@
+{
+    "size": [1280, 720],
+    "background": "brown",
+    "clickables": [
+        {
+            "type": "note",
+            "note_display_image": "default",
+            "text": "blah blah blah",
+            "image": "red",
+            "pos": [300, 200],
+            "display_text": "Important Note"
+        },
+        {
+            "type": "objective",
+            "image": "green",
+            "pos": [600, 200],
+            "display_text": "Do a",
+            "objective": "a",
+            "required_objective": "b"
+        },
+        {
+            "type": "input_reciever",
+            "image": "blue",
+            "pos": [900, 200],
+            "display_text": "input password",
+            "correct_input": "1234",
+            "num_input_style": "default",
+            "objective": "c"
+        },
+        {
+            "type": "door",
+            "level_fn": "test1.json",
+            "image": "door",
+            "pos": [400, 500],
+            "display_text": "Door"
+        }
+    ]
+}

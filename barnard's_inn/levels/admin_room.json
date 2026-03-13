@@ -1,0 +1,71 @@
+{
+    "size": [1300, 600],
+    "background": "admin_room",
+    "use_overlay": true,
+    "clickables": [
+        {
+            "type": "door",
+            "image": "door",
+            "pos": [504, 154],
+            "display_text": "Go to storage room",
+            "level_fn": "storage.json",
+            "required_objective": "unlock_storage"
+        },
+        {
+            "type": "input_reciever",
+            "image": "num_pad",
+            "pos": [691, 281],
+            "display_text": "Number Pad",
+            "correct_input": "57401",
+            "num_input_style": "num_pad",
+            "objective": "unlock_storage"
+        },
+        {
+            "type": "door",
+            "image": "door",
+            "pos": [917, 154],
+            "display_text": "Go to basement",
+            "level_fn": "basement.json"
+        },
+        {
+            "type": "door",
+            "image": "monitor",
+            "pos": [271, 246],
+            "display_text": "Use computer",
+            "level_fn": "login.json",
+            "required_objective": "fix_computer"
+        },
+        {
+            "type": "objective",
+            "image": "computer",
+            "pos": [295, 435],
+            "display_text": "Fix computer",
+            "objective": "fix_computer",
+            "required_objective": "find_ram"
+        },
+        {
+            "type": "note",
+            "image": "note0",
+            "pos": [194, 290],
+            "display_text": "note",
+            "text": "Someone stole the RAM from the computer, probably to sell for a fortune or something. If anyone knows someone who might have done this please let me know!",
+            "note_display_style": "note"
+        },
+        {
+            "type": "note",
+            "image": "note0",
+            "pos": [236, 206],
+            "display_text": "note",
+            "text": "Password hint: \"bun\", converted into ascii numbers.",
+            "note_display_style": "note"
+        },
+        {
+            "type": "note",
+            "image": "ad",
+            "pos": [794, 180],
+            "display_text": "Barnard's Inn ad",
+            "text": "Don't like sitting out in the cold, slowly losing your fingers to frostbite? Come to Barnard's Inn. We provide bed-n-breakfast services and bathrooms.\n\nTel: 5780-122-401",
+            "note_display_style": "ad"
+        }
+    ]
+}

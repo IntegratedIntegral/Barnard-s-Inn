@@ -1,0 +1,35 @@
+{
+    "size": [900, 800],
+    "background": "blue",
+    "clickables": [
+        {
+            "type": "note",
+            "note_display_image": "default",
+            "text": "I am text!",
+            "image": "red",
+            "pos": [800, 100],
+            "display_text": "Very Important Note"
+        },
+        {
+            "type": "objective",
+            "image": "green",
+            "pos": [800, 300],
+            "display_text": "Do b",
+            "objective": "b",
+            "required_objective": "c"
+        },
+        {
+            "type": "none",
+            "image": "blue",
+            "pos": [800, 500],
+            "display_text": "Blue Thing"
+        },
+        {
+            "type": "door",
+            "level_fn": "test.json",
+            "image": "door",
+            "pos": [200, 300],
+            "display_text": "Door"
+        }
+    ]
+}

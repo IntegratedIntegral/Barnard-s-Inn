@@ -1,0 +1,48 @@
+json syntax reference for making levels (yes I had to make a reference guide for myself)
+
+{
+    "size":         2-element int array for the size of the surface that the level is displayed on
+    "background":   dict key for which background image to use
+    "clickables": [ array of clickable sprites in level
+        {
+            "type": "none"              str that determines what kind of clickable this is
+            "image":                    dict key for which image to use
+            "pos":                      2-element int array for the top-left position of clickable, relative to the level window
+            "display_text":             text to display when mouse hovers over the clickable
+            "size":                     (optional) 2-element int array for the size of the sprite; if not provided, then the sprite's size is set to the size of its image
+            "required_objective":       (optional) str that determines which objective needs to be complete before this clickable can be used
+        },
+        {
+            "type": "note"              type "note" means that this is a clickable that displays a note when clicked on
+            "image": ...
+            "pos": ...
+            "display_text": ...
+            "text":                     text to display on note
+            "note_display_style":       dict key for which style (image, horizontal and top padding) to use for the note display
+        },
+        {
+            "type": "door"              type "door" means that this clickable takes the player to another level
+            "image": ...
+            "pos": ...
+            "display_text": ...
+            "level_fn":                 file name for the new level; don't use full file path, just the name
+        },
+        {
+            "type": "objective"         this means an objective will be completed when clicked on
+            "image": ...
+            "pos": ...
+            "display_text": ...
+            "objective":                str that determines which objective is complete
+            "delete_when_complete":     delete this sprite once pressed (if there is a required objective then only once that is complete)
+        },
+        {
+            "type": "input_reciever"    this means that a numerical input display will show when clicked on
+            "image": ...
+            "pos": ...
+            "display_text": ...
+            "correct_input":            numerical str, which is the correct code that player must input
+            "num_input_style":          dict key for which style (image, text position and spacing) to use for the input display
+            "objective":                str that determines which objective will be complete if player inputs the correct code
+        }
+    ]
+}
